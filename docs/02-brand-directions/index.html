@@ -1,0 +1,877 @@
+<title>Ziedi Ogre Brand Directions</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&family=Noto+Serif+Display:ital,wght@0,400;0,500;1,400&family=Forum&family=Yeseva+One&family=Tenor+Sans&family=Lora:ital,wght@0,500;1,500&family=EB+Garamond:ital,wght@0,500;1,500&family=Caveat:wght@500&family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&family=Gilda+Display&family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500&family=Marcellus&family=Parisienne&family=Great+Vibes&family=Mulish:wght@400;600&family=Onest:wght@400;500&family=Nunito+Sans:wght@400;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&family=Oswald:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: a short brief, then three full-width direction studies (spec column + live homepage mock), then a side-by-side verdict. */
+:root{
+  /* page chrome only; each mock below sets its own fixed brand colors */
+  --bg:#f7f6f4; --fg:#1f231e; --muted:#62675f; --line:#dfddd8; --card:#ffffff; --chip:#efedea;
+  --logo-pink:#F0708E; --logo-green:#344A2C;
+  --ui:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151714;--fg:#ecebe7;--muted:#a3a79f;--line:#2e322c;--card:#1d201b;--chip:#262a24;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#151714;--fg:#ecebe7;--muted:#a3a79f;--line:#2e322c;--card:#1d201b;--chip:#262a24;color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--ui);font-size:15px;line-height:1.55;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{text-wrap:balance;margin:0}
+p{margin:0}
+.label{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--muted)}
+
+/* ---------- intro ---------- */
+.intro{padding-block:56px 40px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px;align-items:end;border-bottom:1px solid var(--line)}
+.intro h1{font-size:clamp(30px,4.2vw,46px);line-height:1.08;font-weight:600;letter-spacing:-.02em;margin-top:10px}
+.intro p.lede{margin-top:16px;max-width:60ch;color:var(--muted);font-size:16px}
+.source{display:flex;gap:18px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.source img{width:104px;height:104px;object-fit:contain;background:#fff;border-radius:10px;flex:none}
+.source .chips{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.source .chip{display:flex;align-items:center;gap:6px;font-size:12px;font-variant-numeric:tabular-nums;background:var(--chip);border-radius:99px;padding:4px 10px 4px 4px}
+.source .dot{width:18px;height:18px;border-radius:50%}
+.source p{font-size:13px;color:var(--muted)}
+.source b{color:var(--fg);font-weight:600}
+
+/* ---------- direction section ---------- */
+.dir{padding-block:64px;border-bottom:1px solid var(--line)}
+.dir-head{display:flex;gap:16px 32px;align-items:baseline;flex-wrap:wrap;margin-bottom:28px}
+.dir-head .letter{font-size:13px;font-weight:700;letter-spacing:.1em;color:var(--muted)}
+.dir-head h2{font-size:clamp(26px,3vw,34px);letter-spacing:-.015em;font-weight:600}
+.dir-head .mood{color:var(--muted);font-size:15px}
+.dir-body{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:40px;align-items:start}
+.spec{display:grid;gap:28px;min-width:0}
+.spec h3{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--muted);margin-bottom:10px}
+.why{font-size:14.5px;max-width:52ch}
+.why li{margin-bottom:6px}
+.why ul{margin:0;padding-left:18px}
+
+.swatches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.sw{border-radius:10px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.sw .c{height:58px}
+.sw .t{padding:7px 9px 8px;font-size:11.5px;line-height:1.35}
+.sw .t b{display:block;font-size:12.5px;font-weight:600}
+.sw .t code{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:11px;color:var(--muted)}
+.ratio{display:flex;height:12px;border-radius:99px;overflow:hidden;margin-top:10px;border:1px solid var(--line)}
+.ratio-note{font-size:12px;color:var(--muted);margin-top:6px}
+
+.type{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;display:grid;gap:12px}
+.type .row{display:grid;grid-template-columns:72px minmax(0,1fr);gap:12px;align-items:baseline}
+.type .row span{font-size:11px;color:var(--muted);letter-spacing:.04em}
+.type .glyphs{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+
+/* ---------- mock (shared skeleton; each direction overrides vars) ---------- */
+.mock{--m-bg:#fff;--m-surface:#eee;--m-ink:#111;--m-muted:#555;--m-btn:#111;--m-btn-ink:#fff;--m-accent:#f0708e;--m-deep:#344a2c;--m-line:rgba(0,0,0,.1);
+  --m-display:serif;--m-body:sans-serif;--m-label:"Oswald",sans-serif;
+  background:var(--m-bg);color:var(--m-ink);font-family:var(--m-body);border-radius:14px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.06),0 12px 40px -12px rgba(0,0,0,.18);min-width:0;border:1px solid var(--line)}
+.m-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 24px;border-bottom:1px solid var(--m-line);font-size:13px}
+.m-logo{height:38px;display:flex;align-items:center;gap:8px}
+.m-logo img{height:44px;width:auto;mix-blend-mode:multiply;margin-block:-4px}
+.m-word{font-family:"Oswald",sans-serif;font-weight:500;font-size:20px;letter-spacing:.01em}
+.m-links{display:flex;gap:18px;flex-wrap:wrap;color:var(--m-muted)}
+.m-links a{color:inherit;text-decoration:none}
+.m-cart{font-family:var(--m-label);font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.m-eyebrow{font-family:var(--m-label);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--m-accent-text,var(--m-accent))}
+.m-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:360px}
+.m-hero .copy{padding:44px 36px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.m-hero h4{font-family:var(--m-display);font-weight:500;font-size:clamp(30px,3.4vw,46px);line-height:1.04;margin:0;text-wrap:balance}
+.m-hero p{color:var(--m-muted);font-size:14.5px;max-width:38ch}
+.m-hero .img{background-size:cover;background-position:center;min-height:260px}
+.m-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:4px}
+.m-btn{font-family:var(--m-body);font-size:13.5px;font-weight:500;padding:12px 20px;border-radius:var(--m-radius,999px);background:var(--m-btn);color:var(--m-btn-ink);border:0;cursor:pointer}
+.m-btn.ghost{background:transparent;color:var(--m-ink);box-shadow:inset 0 0 0 1px var(--m-line-strong,var(--m-ink))}
+.m-btn:focus-visible{outline:2px solid var(--m-accent);outline-offset:2px}
+.m-cut{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--m-muted)}
+.m-cut i{width:8px;height:8px;border-radius:50%;background:var(--m-ok,#4f8a4a);flex:none}
+
+.m-products{padding:32px 24px 28px;background:var(--m-surface)}
+.m-products .head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:16px;gap:12px;flex-wrap:wrap}
+.m-products h5{font-family:var(--m-display);font-size:24px;font-weight:500;margin:0}
+.m-products .head a{font-size:12.5px;color:var(--m-ink);text-underline-offset:3px}
+.m-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.m-card{background:var(--m-card,var(--m-bg));border-radius:var(--m-card-radius,10px);overflow:hidden}
+.m-card .ph{aspect-ratio:4/5;background-size:cover;background-position:center;position:relative}
+.m-badge{position:absolute;left:10px;top:10px;font-family:var(--m-label);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;background:var(--m-badge-bg,var(--m-bg));color:var(--m-badge-ink,var(--m-ink));padding:4px 8px;border-radius:4px}
+.m-card .info{padding:12px 12px 14px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.m-card .n{font-size:13.5px;font-weight:500}
+.m-card .c{font-size:11.5px;color:var(--m-muted)}
+.m-card .p{font-family:var(--m-label);font-size:15px;font-variant-numeric:tabular-nums;white-space:nowrap}
+
+.m-sym{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);background:var(--m-sym-bg);color:var(--m-sym-ink)}
+.m-sym .img{background-size:cover;background-position:center;min-height:150px}
+.m-sym .copy{padding:22px 26px;display:flex;flex-direction:column;justify-content:center;gap:6px}
+.m-sym h6{font-family:var(--m-display);font-size:22px;font-weight:500;margin:0}
+.m-sym p{font-size:13px;opacity:.8;max-width:46ch}
+.m-sym .tel{font-family:var(--m-label);letter-spacing:.06em;font-size:13px;margin-top:4px}
+.mock-cap{font-size:12.5px;color:var(--muted);margin-top:10px}
+
+/* ---------- Direction A: Tulpju rīts ---------- */
+.pA{--m-bg:#FBF6F4;--m-surface:#F6E3E5;--m-ink:#26301F;--m-muted:#5E6658;--m-btn:#A8304F;--m-btn-ink:#fff;--m-accent:#E9607F;--m-accent-text:#A8304F;--m-deep:#344A2C;--m-line:rgba(38,48,31,.12);--m-line-strong:rgba(38,48,31,.45);
+  --m-display:"Cormorant Garamond",Georgia,serif;--m-body:"Jost",system-ui,sans-serif;--m-label:"Jost",system-ui,sans-serif;--m-card:#FBF6F4;
+  --m-sym-bg:#344A2C;--m-sym-ink:#F4EFEA}
+.pA .m-hero h4{font-weight:500;font-size:clamp(34px,3.8vw,52px)}
+.pA .m-hero h4 em{font-style:italic;color:#A8304F}
+.pA .m-hero .img{border-radius:0 0 0 160px}
+.pA .m-label-fix{font-weight:500}
+.pA .m-eyebrow,.pA .m-cart,.pA .m-badge,.pA .m-card .p{font-family:"Jost",sans-serif;font-weight:500}
+.pA .m-card .p{font-size:14px}
+.pA .m-sym h6{font-size:24px}
+
+/* ---------- Direction B: Vakara dārzs ---------- */
+.pB{--m-bg:#1C271B;--m-surface:#F2EFEA;--m-ink:#F2EFEA;--m-muted:#B9C0B2;--m-btn:#F2A3B4;--m-btn-ink:#1C271B;--m-accent:#F2A3B4;--m-deep:#1C271B;--m-line:rgba(242,239,234,.14);--m-line-strong:rgba(242,239,234,.5);
+  --m-display:"Playfair Display",Georgia,serif;--m-body:"Montserrat",system-ui,sans-serif;--m-label:"Montserrat",system-ui,sans-serif;--m-radius:2px;--m-card-radius:2px;--m-card:#fff;--m-ok:#9fd39a;
+  --m-sym-bg:#2B3A29;--m-sym-ink:#F2EFEA;--m-badge-bg:#1C271B;--m-badge-ink:#F2EFEA}
+.pB .m-products{color:#1C271B}
+.pB .m-products .head a{color:#1C271B}
+.pB .m-card .c{color:#5f6a5a}
+.pB .m-eyebrow,.pB .m-cart,.pB .m-badge{font-weight:600;font-size:10.5px;letter-spacing:.22em}
+.pB .m-card .p{font-family:"Playfair Display",serif;font-size:16px}
+.pB .m-hero{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}
+.pB .m-hero h4{font-weight:500}
+.pB .m-hero h4 em{font-style:italic;color:#F2A3B4}
+.pB .m-hero .img{margin:22px 22px 22px 0;min-height:300px}
+.pB .m-btn{font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:13px 20px}
+.pB .m-products h5{font-size:26px}
+
+/* ---------- Direction C: Svaigi griezti ---------- */
+.pC{--m-bg:#FFFFFF;--m-surface:#F4F4F1;--m-ink:#1A2417;--m-muted:#596255;--m-btn:#1A2417;--m-btn-ink:#fff;--m-accent:#F0708E;--m-accent-text:#C42D56;--m-line:rgba(26,36,23,.12);--m-line-strong:#1A2417;
+  --m-display:"Oswald","Arial Narrow",sans-serif;--m-body:"Manrope",system-ui,sans-serif;--m-label:"Oswald","Arial Narrow",sans-serif;--m-radius:6px;--m-card-radius:6px;
+  --m-sym-bg:#E9EAE5;--m-sym-ink:#1A2417;--m-badge-bg:#F0708E;--m-badge-ink:#1A2417}
+.pC .m-hero{background:#F8C9D4}
+.pC .m-hero h4{text-transform:uppercase;font-weight:500;font-size:clamp(34px,4.2vw,58px);line-height:.98;letter-spacing:-.005em}
+.pC .m-hero h4 span{color:#2F4A2A}
+.pC .m-hero p{color:#3d2a30}
+.pC .m-hero .img{margin:18px 18px 18px 0;border-radius:6px}
+.pC .m-products{background:#fff}
+.pC .m-products h5{text-transform:uppercase;font-size:22px;letter-spacing:.02em}
+.pC .m-card{background:#F4F4F1}
+.pC .m-sym h6{text-transform:uppercase;font-size:20px;letter-spacing:.02em}
+
+/* ---------- Direction D: C's type + logo colours ---------- */
+.dir.featured{border-bottom:2px solid var(--fg)}
+.new-tag{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;background:var(--logo-pink);color:#1A2417;padding:3px 8px;border-radius:4px}
+.pD{--m-bg:#FBF6F4;--m-ink:#26301F;--m-muted:#5E6658;--m-btn:#A8304F;--m-btn-ink:#fff;--m-line:rgba(38,48,31,.12);--m-body:"Jost",system-ui,sans-serif;--m-radius:999px;--m-card-radius:10px;
+  --hero-bg:#F6E3E5;--hero-ink:#26301F;--hero-muted:#5E4A50;--hero-accent:#A8304F;--hero-btn:#A8304F;--hero-btn-ink:#fff;--hero-dot:#A8304F;
+  --m-sym-bg:#344A2C;--m-sym-ink:#F4EFEA;--m-badge-bg:#FBF6F4;--m-badge-ink:#A8304F}
+.pD[data-hero="tulip"]{--hero-bg:#F0708E;--hero-ink:#26301F;--hero-muted:#3a1d26;--hero-accent:#FBF6F4;--hero-btn:#26301F;--hero-btn-ink:#fff;--hero-dot:#26301F}
+.pD[data-hero="rose"]{--hero-bg:#A8304F;--hero-ink:#fff;--hero-muted:#F6DDE3;--hero-accent:#F6E3E5;--hero-btn:#FBF6F4;--hero-btn-ink:#A8304F;--hero-dot:#fff}
+.pD .m-products{background:var(--m-bg)}
+.pD .m-card{background:#fff}
+.pD .m-hero .img{border-radius:0 0 0 140px;margin:0}
+.swatches.s4{grid-template-columns:repeat(4,minmax(0,1fr))}
+
+/* ---------- font library ---------- */
+.lib{padding-block:64px;border-bottom:1px solid var(--line)}
+.sec-head{display:grid;gap:10px;margin-bottom:28px;max-width:70ch}
+.sec-head h2{font-size:clamp(26px,3vw,34px);letter-spacing:-.015em;font-weight:600}
+.sec-head p{color:var(--muted)}
+.lib h3.grp{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--muted);margin:28px 0 12px}
+.fonts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:12px}
+.font{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;display:grid;gap:10px;align-content:start;min-width:0}
+.font .top{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.font .name{font-size:13px;font-weight:600}
+.tag{font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 7px;border-radius:4px;background:var(--chip);color:var(--muted);white-space:nowrap}
+.tag.top-pick{background:#F6E3E5;color:#8E2643}
+.tag.good{background:#E3EADB;color:#2F4227}
+.font .spec-big{font-size:36px;line-height:1.05;overflow-wrap:anywhere}
+.font .spec-ru{font-size:17px;color:var(--muted);overflow-wrap:anywhere}
+.font p{font-size:13.5px}
+.font p b{font-weight:600}
+.body-fonts .font .spec-big{font-size:16px;line-height:1.5}
+.excluded{margin-top:22px;font-size:13.5px;color:var(--muted);max-width:80ch}
+.excluded b{color:var(--fg)}
+
+/* ---------- colour review ---------- */
+.review{padding-block:64px;border-bottom:1px solid var(--line)}
+.demo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:28px}
+.demo .tile{border-radius:12px;padding:28px 18px 16px;display:grid;justify-items:center;gap:14px;border:1px solid var(--line)}
+.demo .petal{width:72px;height:72px;border-radius:50% 0 50% 50%;background:#F0708E;transform:rotate(-45deg)}
+.demo .cap{font-size:12px;color:#26301F;text-align:center}
+.demo .cap b{display:block;font-size:13px}
+.points{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.point{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;min-width:0}
+.point h3{font-size:16px;font-weight:600;margin-bottom:8px}
+.point p,.point li{font-size:14px}
+.point ul{margin:8px 0 0;padding-left:18px}
+.point li{margin-bottom:5px}
+.point .kicker{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--muted);margin-bottom:6px}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.split .side{border-radius:12px;padding:16px;display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:center;border:1px solid var(--line)}
+.split .side .ph{aspect-ratio:4/5;border-radius:8px;background-size:cover;background-position:center;background-color:#fff}
+.split .side .t{font-size:13px;color:#26301F}
+.split .side .t b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;font-weight:600;line-height:1.1;margin-bottom:4px}
+.verdict{margin-top:20px;border-radius:14px;padding:24px;background:#344A2C;color:#F4EFEA;display:grid;gap:10px}
+.verdict h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:30px;line-height:1.1}
+.verdict p,.verdict li{font-size:14.5px;color:#E2E8DC}
+.verdict ul{margin:4px 0 0;padding-left:18px}
+.verdict li{margin-bottom:5px}
+.verdict .kicker{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:#F2A3B4}
+@media (max-width:820px){.points,.split{grid-template-columns:minmax(0,1fr)}.demo{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){.swatches.s4{grid-template-columns:repeat(2,minmax(0,1fr))}.lib,.review{padding-block:44px}}
+.switches{display:flex;gap:10px 24px;flex-wrap:wrap;margin-bottom:14px;align-items:center}
+.switches .lbl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--muted);margin-right:4px}
+.switch .aa{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:var(--chip);font-size:13px}
+.pD .m-hero{background:var(--hero-bg);color:var(--hero-ink);min-height:400px;transition:background-color .35s ease,color .35s ease}
+.pD{--hd:"Cormorant Garamond",Georgia,serif;--hd-tt:none;--hd-w:500;--hd-ls:-.015em;--hd-ls-sm:0;--hd-size:clamp(48px,6.2vw,86px);--hd-lh:.92;--hd-em:italic;--hd-card:19px}
+.pD[data-type="noto"]{--hd:"Noto Serif Display",Georgia,serif;--hd-w:400;--hd-size:clamp(44px,5.6vw,78px);--hd-lh:.98;--hd-ls:-.02em;--hd-card:17px}
+.pD[data-type="fraunces"]{--hd:"Fraunces",Georgia,serif;--hd-w:400;--hd-size:clamp(44px,5.8vw,80px);--hd-lh:.95;--hd-ls:-.02em;--hd-card:17px}
+.pD[data-type="fraunces"] .m-hero h4,.pD[data-type="fraunces"] .m-products h5,.pD[data-type="fraunces"] .m-sym h6,.pD[data-type="fraunces"] .m-card .n{font-variation-settings:"SOFT" 100}
+.pD[data-type="gilda"]{--hd:"Gilda Display",Georgia,serif;--hd-w:400;--hd-size:clamp(44px,5.8vw,80px);--hd-lh:.98;--hd-ls:-.01em;--hd-em:normal;--hd-card:18px}
+.pD[data-type="forum"]{--hd:"Forum",Georgia,serif;--hd-w:400;--hd-size:clamp(46px,6vw,84px);--hd-lh:.95;--hd-ls:0;--hd-em:normal;--hd-card:19px}
+.pD[data-type="yeseva"]{--hd:"Yeseva One",Georgia,serif;--hd-w:400;--hd-size:clamp(40px,5.2vw,72px);--hd-lh:1;--hd-ls:-.01em;--hd-em:normal;--hd-card:16px}
+.pD[data-type="tenor"]{--hd:"Tenor Sans",system-ui,sans-serif;--hd-tt:uppercase;--hd-w:400;--hd-size:clamp(34px,4.4vw,60px);--hd-lh:1.04;--hd-ls:.04em;--hd-ls-sm:.06em;--hd-em:normal;--hd-card:14px}
+.pD[data-type="oswald"]{--hd:"Oswald","Arial Narrow",sans-serif;--hd-tt:uppercase;--hd-w:500;--hd-size:clamp(40px,5.4vw,74px);--hd-lh:.94;--hd-ls:-.005em;--hd-ls-sm:.03em;--hd-em:normal;--hd-card:14px}
+.pD[data-base="sage"]{--m-bg:#EEF1E7;--m-line:rgba(38,48,31,.12)}
+.pD[data-hero="sage"]{--hero-bg:#E3EADB;--hero-ink:#26301F;--hero-muted:#4F5A49;--hero-accent:#A8304F;--hero-btn:#A8304F;--hero-btn-ink:#fff;--hero-dot:#A8304F}
+.pD .m-hero h4{font-family:var(--hd);text-transform:var(--hd-tt);font-weight:var(--hd-w);font-size:var(--hd-size);line-height:var(--hd-lh);letter-spacing:var(--hd-ls)}
+.pD .m-hero h4 span{color:var(--hero-accent);font-style:var(--hd-em)}
+.pD .m-products h5,.pD .m-sym h6{font-family:var(--hd);text-transform:var(--hd-tt);font-weight:var(--hd-w);letter-spacing:var(--hd-ls-sm);font-size:28px}
+.pD .m-card .n{font-family:var(--hd);text-transform:var(--hd-tt);font-weight:var(--hd-w);letter-spacing:var(--hd-ls-sm);font-size:var(--hd-card)}
+.pD[data-type="cormorant"] .m-card .n{font-weight:600}
+.pD,.pD .m-nav,.pD .m-products{transition:background-color .35s ease}
+.pD .m-hero p{color:var(--hero-muted);font-size:15px;max-width:30ch}
+.pD .m-hero .m-eyebrow{color:var(--hero-ink)}
+.pD .m-hero .m-btn{background:var(--hero-btn);color:var(--hero-btn-ink)}
+.pD .m-hero .m-btn.ghost{background:transparent;color:var(--hero-ink);box-shadow:inset 0 0 0 1px var(--hero-ink)}
+.pD .m-hero .m-cut{color:var(--hero-muted)}
+.pD .m-hero .m-cut i{background:var(--hero-dot)}
+.pD .m-card .c{display:none}
+.switch{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.switch button{display:flex;align-items:center;gap:8px;font:inherit;font-size:13px;font-weight:500;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:99px;padding:6px 14px 6px 6px;cursor:pointer}
+.switch button .dot{width:22px;height:22px;border-radius:50%;border:1px solid rgba(0,0,0,.08)}
+.switch button[aria-pressed="true"]{border-color:var(--fg);box-shadow:inset 0 0 0 1px var(--fg)}
+.switch button:focus-visible{outline:2px solid var(--logo-pink);outline-offset:2px}
+.rules{margin:0;padding-left:18px;font-size:14.5px}
+.rules li{margin-bottom:6px}
+
+/* ---------- compare ---------- */
+.compare{padding-block:64px}
+.compare h2{font-size:clamp(24px,2.6vw,30px);letter-spacing:-.015em;font-weight:600;margin-bottom:20px}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:680px;font-size:14px}
+th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600}
+tbody tr:last-child td{border-bottom:0}
+td:first-child{color:var(--muted);width:22%}
+.rec{margin-top:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.rec>div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.rec h3{font-size:17px;font-weight:600;margin-bottom:8px}
+.rec p,.rec li{font-size:14.5px;color:var(--fg)}
+.rec ul{margin:8px 0 0;padding-left:18px}
+.rec li{margin-bottom:5px}
+.rec .pick{border-color:color-mix(in srgb,var(--logo-pink) 55%,var(--line))}
+.rec .pick .label{color:#c42d56}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .rec .pick .label{color:#f49ab0}}
+:root[data-theme="dark"] .rec .pick .label{color:#f49ab0}
+footer{padding-block:28px 48px;color:var(--muted);font-size:12.5px;border-top:1px solid var(--line)}
+
+/* ---------- responsive ---------- */
+@media (max-width:980px){
+  .dir-body{grid-template-columns:minmax(0,1fr)}
+  .intro{grid-template-columns:minmax(0,1fr);gap:24px}
+  .rec{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:640px){
+  .m-links{display:none}
+  .m-hero{grid-template-columns:minmax(0,1fr)}
+  .m-hero .copy{padding:28px 22px}
+  .m-hero .img{min-height:220px;order:-1}
+  .pA .m-hero .img{border-radius:0 0 0 90px}
+  .pB .m-hero .img,.pC .m-hero .img{margin:16px 16px 0}
+  .m-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .m-grid .m-card:nth-child(3){display:none}
+  .m-sym{grid-template-columns:minmax(0,1fr)}
+  .swatches{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .dir,.compare{padding-block:44px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<header class="wrap intro">
+  <div>
+    <div class="label">Ziedi Ogre · Brand foundation · Step 3</div>
+    <h1>Three brand directions for the new ziediogre.lv</h1>
+    <p class="lede">Each one starts from the new tulip logo and is tested on a real homepage slice: header, hero, best sellers and the sympathy band. The photos are from their current shop. The site is in Latvian, with English possibly later, and every font covers ā č ē ģ ī ķ ļ ņ š ū ž.</p>
+  </div>
+  <div class="source">
+    <img src="img/logo.png" alt="Ziedi Ogre 2026 logo: four pink tulips with an infinity-loop stem above the wordmark ZiediOgre.lv">
+    <div>
+      <p><b>Taken from the logo</b><br>Wordmark is Oswald. Two colours:</p>
+      <div class="chips">
+        <span class="chip"><span class="dot" style="background:#F0708E"></span>Tulip #F0708E</span>
+        <span class="chip"><span class="dot" style="background:#344A2C"></span>Leaf #344A2C</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ================= D (mix) ================= -->
+<section class="wrap dir featured" id="d">
+  <div class="dir-head">
+    <span class="new-tag">New</span>
+    <h2>D · Lielie burti</h2>
+    <span class="mood">Soft, romantic, warm (A) with big type and minimal copy (C), now on a sage green base.</span>
+  </div>
+  <div class="dir-body">
+    <div class="spec">
+      <div>
+        <h3>Palette</h3>
+        <div class="swatches s4">
+          <div class="sw"><div class="c" style="background:#EEF1E7"></div><div class="t"><b>Sage</b><code>#EEF1E7</code><br>Green base</div></div>
+          <div class="sw"><div class="c" style="background:#E3EADB"></div><div class="t"><b>Fern</b><code>#E3EADB</code><br>Green sections</div></div>
+          <div class="sw"><div class="c" style="background:#FBF6F4"></div><div class="t"><b>Petal</b><code>#FBF6F4</code><br>Warm base</div></div>
+          <div class="sw"><div class="c" style="background:#F6E3E5"></div><div class="t"><b>Blush</b><code>#F6E3E5</code><br>Hero, sections</div></div>
+          <div class="sw"><div class="c" style="background:#F0708E"></div><div class="t"><b>Tulip</b><code>#F0708E</code><br>Logo pink, accents</div></div>
+          <div class="sw"><div class="c" style="background:#A8304F"></div><div class="t"><b>Rose</b><code>#A8304F</code><br>Buttons, links</div></div>
+          <div class="sw"><div class="c" style="background:#344A2C"></div><div class="t"><b>Leaf</b><code>#344A2C</code><br>Sympathy, footer</div></div>
+          <div class="sw"><div class="c" style="background:#26301F"></div><div class="t"><b>Ink</b><code>#26301F</code><br>Text</div></div>
+        </div>
+        <div class="ratio" aria-hidden="true"><span style="flex:50;background:#EEF1E7"></span><span style="flex:12;background:#FFFFFF"></span><span style="flex:12;background:#F6E3E5"></span><span style="flex:10;background:#26301F"></span><span style="flex:8;background:#344A2C"></span><span style="flex:5;background:#A8304F"></span><span style="flex:3;background:#F0708E"></span></div>
+        <p class="ratio-note">Shown with the sage base. Rose buttons pass WCAG AA on sage (5.7:1), petal (6.1:1) and white (6.6:1). Ink on sage is 12:1.</p>
+      </div>
+      <div>
+        <h3>Type</h3>
+        <div class="type">
+          <div class="row"><span>Option 1</span><div style="font-family:'Oswald',sans-serif;font-size:32px;line-height:.95;font-weight:500;text-transform:uppercase">Ziedi ar sirdi</div></div>
+          <div class="row"><span>Option 2</span><div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:38px;line-height:.95;font-weight:500">Ziedi ar <i>sirdi</i></div></div>
+          <div class="row"><span>Body</span><div style="font-family:'Jost',sans-serif;font-size:15px">Pasūti līdz 15:00, un piegādāsim šodien.</div></div>
+          <div class="glyphs" style="font-family:'Oswald',sans-serif;font-size:16px">ā č ē ģ ī ķ ļ ņ š ū ž · Доставка цветов в Огре</div>
+        </div>
+      </div>
+      <div>
+        <h3>Minimal copy rules</h3>
+        <ul class="rules">
+          <li>Headline: 3 to 5 words, in capitals.</li>
+          <li>One supporting line, then one main button.</li>
+          <li>Product cards show the name and price only.</li>
+          <li>Everything else (delivery zones, care tips) lives one click deeper.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div>
+      <div class="switches">
+        <div class="switch" role="group" aria-label="Page base colour">
+          <span class="lbl">Base</span>
+          <button type="button" data-base="sage" aria-pressed="true"><span class="dot" style="background:#EEF1E7"></span>Sage green</button>
+          <button type="button" data-base="petal" aria-pressed="false"><span class="dot" style="background:#FBF6F4"></span>Warm white</button>
+        </div>
+        <div class="switch" role="group" aria-label="Hero colour">
+          <span class="lbl">Hero</span>
+          <button type="button" data-hero="blush" aria-pressed="true"><span class="dot" style="background:#F6E3E5"></span>Blush</button>
+          <button type="button" data-hero="sage" aria-pressed="false"><span class="dot" style="background:#E3EADB"></span>Fern</button>
+          <button type="button" data-hero="tulip" aria-pressed="false"><span class="dot" style="background:#F0708E"></span>Tulip</button>
+          <button type="button" data-hero="rose" aria-pressed="false"><span class="dot" style="background:#A8304F"></span>Rose</button>
+        </div>
+        <div class="switch" role="group" aria-label="Headline font">
+          <span class="lbl">Headline</span>
+          <button type="button" data-type="cormorant" aria-pressed="true"><span class="aa" style="font-family:'Cormorant Garamond',serif;font-style:italic">Aa</span>Cormorant</button>
+          <button type="button" data-type="fraunces" aria-pressed="false"><span class="aa" style="font-family:'Fraunces',serif;font-style:italic">Aa</span>Fraunces</button>
+          <button type="button" data-type="gilda" aria-pressed="false"><span class="aa" style="font-family:'Gilda Display',serif">Aa</span>Gilda</button>
+          <button type="button" data-type="noto" aria-pressed="false"><span class="aa" style="font-family:'Noto Serif Display',serif">Aa</span>Noto Display</button>
+          <button type="button" data-type="forum" aria-pressed="false"><span class="aa" style="font-family:'Forum',serif">Aa</span>Forum</button>
+          <button type="button" data-type="yeseva" aria-pressed="false"><span class="aa" style="font-family:'Yeseva One',serif">Aa</span>Yeseva</button>
+          <button type="button" data-type="tenor" aria-pressed="false"><span class="aa" style="font-family:'Tenor Sans',sans-serif">AA</span>Tenor</button>
+          <button type="button" data-type="oswald" aria-pressed="false"><span class="aa" style="font-family:'Oswald',sans-serif">AA</span>Oswald</button>
+        </div>
+      </div>
+      <div class="mock pC pD" id="mockD" data-base="sage" data-hero="blush" data-type="cormorant" role="img" aria-label="Homepage mock in direction D">
+        <div class="m-nav">
+          <div class="m-logo"><img src="img/logo.png" alt=""></div>
+          <nav class="m-links"><a>Veikals</a><a>Kāzām</a><a>Sēru floristika</a><a>Automāts 24/7</a><a>Kontakti</a></nav>
+          <span class="m-cart">Grozs (0)</span>
+        </div>
+        <div class="m-hero">
+          <div class="copy">
+            <span class="m-eyebrow">Ogre · Ikšķile · 24/7</span>
+            <h4>Svaigi ziedi <span>katru dienu</span></h4>
+            <p>Ģimenes floristi ar 15+ gadu pieredzi.</p>
+            <div class="m-actions"><button class="m-btn" type="button">Pasūtīt ziedus</button></div>
+            <span class="m-cut"><i></i>Līdz 15:00, piegāde šodien</span>
+          </div>
+          <div class="img" style="background-image:url(img/white.jpg)"></div>
+        </div>
+        <div class="m-products">
+          <div class="head"><h5>Iecienītākie</h5><a>Visi ziedi</a></div>
+          <div class="m-grid">
+            <div class="m-card"><div class="ph" style="background-image:url(img/sofie.jpg)"><span class="m-badge">Salonā šodien</span></div><div class="info"><div class="n">Sofie</div><span class="p">€40</span></div></div>
+            <div class="m-card"><div class="ph" style="background-image:url(img/florist.jpg)"></div><div class="info"><div class="n">Elegance</div><span class="p">€45</span></div></div>
+            <div class="m-card"><div class="ph" style="background-image:url(img/macaron.jpg)"></div><div class="info"><div class="n">Makarūnu kastīte</div><span class="p">€45</span></div></div>
+          </div>
+        </div>
+        <div class="m-sym">
+          <div class="img" style="background-image:url(img/sympathy.jpg)"></div>
+          <div class="copy"><h6>Sēru floristika</h6><p>Vainagi un štrausi, gatavoti ar cieņu.</p><span class="tel">+371 26533766</span></div>
+        </div>
+      </div>
+      <p class="mock-cap">Mix base, hero and headline font above. Your choice is remembered in this browser. Leaf green stays in the sympathy band. Product cards stay white on both bases so the photos don't sit in grey boxes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= Font library ================= -->
+<section class="wrap lib" id="fonts">
+  <div class="sec-head">
+    <div class="label">Font library</div>
+    <h2>Fonts that suit a flower shop</h2>
+    <p>Every font here is free (Google Fonts) and was tested for full Latvian support (ā č ē ģ ī ķ ļ ņ š ū ž). A font missing even one of these letters would mix in a different font mid-word, so those are left out.</p>
+  </div>
+
+  <h3 class="grp">Headlines</h3>
+  <div class="fonts">
+    <div class="font"><div class="top"><span class="name">Cormorant Garamond</span><span class="tag top-pick">Top pick</span></div>
+      <div class="spec-big" style="font-family:'Cormorant Garamond',serif;font-weight:500">Ziedi ar <i>sirdi</i></div>
+      <div class="spec-ru" style="font-family:'Cormorant Garamond',serif">Цветы с любовью · ģ ķ ļ ņ</div>
+      <p><b>Feels:</b> delicate, romantic, hand-crafted. Thin strokes like petals.<br><b>Use:</b> big hero headlines. Too thin below 20px.</p></div>
+    <div class="font"><div class="top"><span class="name">Noto Serif Display</span><span class="tag top-pick">Top pick</span></div>
+      <div class="spec-big" style="font-family:'Noto Serif Display',serif">Ziedi ar <i>sirdi</i></div>
+      <div class="spec-ru" style="font-family:'Noto Serif Display',serif">Цветы с любовью · ģ ķ ļ ņ</div>
+      <p><b>Feels:</b> sharp, fashion-magazine luxury.<br><b>Use:</b> if you want more "high-end" than "sweet". Very strong for weddings.</p></div>
+    <div class="font"><div class="top"><span class="name">Forum</span><span class="tag good">Good</span></div>
+      <div class="spec-big" style="font-family:'Forum',serif">Ziedi ar sirdi</div>
+      <div class="spec-ru" style="font-family:'Forum',serif">Цветы с любовью · ģ ķ ļ ņ</div>
+      <p><b>Feels:</b> calm, classical, timeless. Like letters carved in stone.<br><b>Use:</b> elegant and respectful, so it also suits sympathy. No italic.</p></div>
+    <div class="font"><div class="top"><span class="name">Yeseva One</span><span class="tag good">Good</span></div>
+      <div class="spec-big" style="font-family:'Yeseva One',serif">Ziedi ar sirdi</div>
+      <div class="spec-ru" style="font-family:'Yeseva One',serif">Цветы с любовью · ģ ķ ļ ņ</div>
+      <p><b>Feels:</b> soft, round, feminine, warm.<br><b>Use:</b> short headlines only. Can tip into "sweet" if overused.</p></div>
+    <div class="font"><div class="top"><span class="name">Tenor Sans</span><span class="tag good">Good</span></div>
+      <div class="spec-big" style="font-family:'Tenor Sans',sans-serif;text-transform:uppercase;letter-spacing:.04em;font-size:28px">Ziedi ar sirdi</div>
+      <div class="spec-ru" style="font-family:'Tenor Sans',sans-serif">Цветы с любовью · ģ ķ ļ ņ</div>
+      <p><b>Feels:</b> modern but gentle. Flared strokes, like a stem.<br><b>Use:</b> the middle ground between a serif and Oswald caps.</p></div>
+    <div class="font"><div class="top"><span class="name">Lora</span><span class="tag">OK</span></div>
+      <div class="spec-big" style="font-family:'Lora',serif;font-weight:500">Ziedi ar <i>sirdi</i></div>
+      <div class="spec-ru" style="font-family:'Lora',serif">Цветы с любовью · ģ ķ ļ ņ</div>
+      <p><b>Feels:</b> warm, friendly, bookish.<br><b>Use:</b> safe and readable, but common. Less memorable.</p></div>
+    <div class="font"><div class="top"><span class="name">EB Garamond</span><span class="tag">OK</span></div>
+      <div class="spec-big" style="font-family:'EB Garamond',serif;font-weight:500">Ziedi ar <i>sirdi</i></div>
+      <div class="spec-ru" style="font-family:'EB Garamond',serif">Цветы с любовью · ģ ķ ļ ņ</div>
+      <p><b>Feels:</b> classic, traditional, literary.<br><b>Use:</b> lovely in text, but less impact at big sizes than Cormorant.</p></div>
+    <div class="font"><div class="top"><span class="name">Oswald</span><span class="tag">Logo font</span></div>
+      <div class="spec-big" style="font-family:'Oswald',sans-serif;font-weight:500;text-transform:uppercase;font-size:30px">Ziedi ar sirdi</div>
+      <div class="spec-ru" style="font-family:'Oswald',sans-serif">Цветы с любовью · ģ ķ ļ ņ</div>
+      <p><b>Feels:</b> bold, direct, modern.<br><b>Use:</b> prices, labels, small caps. Ties the site to the logo.</p></div>
+  </div>
+
+  <h3 class="grp">Handwritten accents (small doses only)</h3>
+  <div class="fonts">
+    <div class="font"><div class="top"><span class="name">Caveat</span><span class="tag good">Recommended</span></div>
+      <div class="spec-big" style="font-family:'Caveat',cursive;font-weight:500;font-size:34px">Ar mīlestību, no Ogres</div>
+      <div class="spec-ru" style="font-family:'Caveat',cursive;font-size:20px">Цветы с любовью · ģ ķ ļ ņ</div>
+      <p><b>Use:</b> "florist's note" details and the card-message preview at checkout. Feels personal, like the mother and daughter wrote it.</p></div>
+    <div class="font"><div class="top"><span class="name">Great Vibes</span><span class="tag">Weddings only</span></div>
+      <div class="spec-big" style="font-family:'Great Vibes',cursive;font-size:38px">Kāzu ziedi</div>
+      <div class="spec-ru" style="font-family:'Great Vibes',cursive;font-size:24px">Свадебные цветы</div>
+      <p><b>Use:</b> one decorative word on the wedding page. Never for buttons, menus or prices.</p></div>
+  </div>
+
+  <h3 class="grp">Body text (menus, descriptions, checkout)</h3>
+  <div class="fonts body-fonts">
+    <div class="font"><div class="top"><span class="name">Jost</span><span class="tag top-pick">Current</span></div>
+      <div class="spec-big" style="font-family:'Jost',sans-serif">Pasūti līdz 15:00, un piegādāsim šodien. Доставка сегодня.</div>
+      <p>Geometric and soft. Matches Oswald's clean feel.</p></div>
+    <div class="font"><div class="top"><span class="name">Mulish</span><span class="tag good">Good</span></div>
+      <div class="spec-big" style="font-family:'Mulish',sans-serif">Pasūti līdz 15:00, un piegādāsim šodien. Доставка сегодня.</div>
+      <p>Light, airy, very readable on phones.</p></div>
+    <div class="font"><div class="top"><span class="name">Onest</span><span class="tag good">Good</span></div>
+      <div class="spec-big" style="font-family:'Onest',sans-serif">Pasūti līdz 15:00, un piegādāsim šodien. Доставка сегодня.</div>
+      <p>Modern and neutral. Designed with Cyrillic first, so Russian looks best.</p></div>
+    <div class="font"><div class="top"><span class="name">Nunito Sans</span><span class="tag">OK</span></div>
+      <div class="spec-big" style="font-family:'Nunito Sans',sans-serif">Pasūti līdz 15:00, un piegādāsim šodien. Доставка сегодня.</div>
+      <p>Friendly and rounded. Slightly less refined.</p></div>
+  </div>
+
+  <h3 class="grp">Also possible now that the site is Latvian-only</h3>
+  <div class="fonts">
+    <div class="font"><div class="top"><span class="name">Fraunces</span><span class="tag top-pick">Top pick</span></div>
+      <div class="spec-big" style="font-family:'Fraunces',serif;font-variation-settings:'SOFT' 100">Ziedi ar <i>sirdi</i></div>
+      <div class="spec-ru" style="font-family:'Fraunces',serif">ā č ē ģ ī ķ ļ ņ š ū ž</div>
+      <p><b>Feels:</b> soft, warm, a little old-fashioned in a charming way. Its italic is very romantic.<br><b>Use:</b> the closest font to "soft, romantic, warm". Widely used lately, so it's less unique.</p></div>
+    <div class="font"><div class="top"><span class="name">Gilda Display</span><span class="tag top-pick">Top pick</span></div>
+      <div class="spec-big" style="font-family:'Gilda Display',serif">Ziedi ar sirdi</div>
+      <div class="spec-ru" style="font-family:'Gilda Display',serif">ā č ē ģ ī ķ ļ ņ š ū ž</div>
+      <p><b>Feels:</b> graceful, slender, classic boutique.<br><b>Use:</b> elegant headlines with a lighter touch than Cormorant. No italic.</p></div>
+    <div class="font"><div class="top"><span class="name">Bodoni Moda</span><span class="tag good">Good</span></div>
+      <div class="spec-big" style="font-family:'Bodoni Moda',serif;font-weight:500">Ziedi ar <i>sirdi</i></div>
+      <div class="spec-ru" style="font-family:'Bodoni Moda',serif">ā č ē ģ ī ķ ļ ņ š ū ž</div>
+      <p><b>Feels:</b> high fashion, Vogue cover.<br><b>Use:</b> very luxurious, but colder than the warm mood you want.</p></div>
+    <div class="font"><div class="top"><span class="name">Marcellus</span><span class="tag good">Good</span></div>
+      <div class="spec-big" style="font-family:'Marcellus',serif">Ziedi ar sirdi</div>
+      <div class="spec-ru" style="font-family:'Marcellus',serif">ā č ē ģ ī ķ ļ ņ š ū ž</div>
+      <p><b>Feels:</b> calm, classical, gently flared.<br><b>Use:</b> similar to Forum, a little softer. Good for menus in capitals.</p></div>
+    <div class="font"><div class="top"><span class="name">Parisienne</span><span class="tag">Accent only</span></div>
+      <div class="spec-big" style="font-family:'Parisienne',cursive;font-size:36px">Ar mīlestību</div>
+      <div class="spec-ru" style="font-family:'Parisienne',cursive;font-size:22px">ā č ē ģ ī ķ ļ ņ š ū ž</div>
+      <p><b>Use:</b> softer, lighter script than Great Vibes. One word at a time.</p></div>
+  </div>
+  <p class="excluded"><b>Still left out:</b> Italiana and Prata are missing Latvian letters such as ā ē ķ ļ ņ.</p>
+</section>
+
+<!-- ================= Colour review ================= -->
+<section class="wrap review" id="review">
+  <div class="sec-head">
+    <div class="label">Colour review</div>
+    <h2>Sage green base with pink accents: does it work?</h2>
+    <p>Short answer: yes, and it may be the strongest option. Here is why, what could go wrong, and how to avoid it.</p>
+  </div>
+
+  <div class="demo" aria-label="The same pink shown on three backgrounds">
+    <div class="tile" style="background:#FFFFFF"><div class="petal"></div><div class="cap"><b>On white</b>Pink looks clean but flat</div></div>
+    <div class="tile" style="background:#FBF6F4"><div class="petal"></div><div class="cap"><b>On warm white</b>Soft and cosy, a bit less vivid</div></div>
+    <div class="tile" style="background:#E3EADB"><div class="petal"></div><div class="cap"><b>On sage</b>The same pink looks brighter</div></div>
+  </div>
+
+  <div class="points">
+    <div class="point">
+      <div class="kicker">1 · Why it works</div>
+      <h3>Green makes pink flowers look more alive</h3>
+      <p>Pink and green sit opposite each other on the colour wheel. Next to each other, each one looks stronger. This effect is called simultaneous contrast. The three petals above are the exact same pink. It's the reason florists wrap bouquets in foliage, and the reason the logo pairs pink tulips with green leaves. On a sage page, the product photos will look fresher without any editing.</p>
+    </div>
+    <div class="point">
+      <div class="kicker">2 · What people feel</div>
+      <h3>Sage reads as fresh, calm and natural</h3>
+      <p>People mostly link soft greens with nature, freshness and calm. Pink links to care, affection and romance. Dusty, deeper pinks (like Rose) read adult and premium. Bright saturated pinks read playful and young, which is why Tulip stays a small accent. These associations are learned and depend on culture. In real life, what matters most for a shop is that the colours are consistent, recognisable and easy to read.</p>
+    </div>
+    <div class="point">
+      <div class="kicker">3 · The risk</div>
+      <h3>The wrong green looks like a pharmacy</h3>
+      <ul>
+        <li><b>Mint or blue-green</b> reads medical, dental or "eco cleaning product". Avoid it.</li>
+        <li>Use a <b>warm, slightly grey-yellow sage</b> (#EEF1E7). It reads as "garden" and sits well next to the warm logo pink.</li>
+        <li>Keep it <b>very light</b>. A darker green across the whole page feels heavy and pushes the flowers back.</li>
+      </ul>
+    </div>
+    <div class="point">
+      <div class="kicker">4 · The photo problem</div>
+      <h3>White-background photos need white cards</h3>
+      <p>Their product photos are shot on white or grey fabric. Put straight onto sage, every photo becomes a visible pale rectangle. The fix:</p>
+      <ul>
+        <li>Product cards stay <b>white</b>, which frames each photo cleanly.</li>
+        <li>For the next photoshoot, use one consistent background. A light sage backdrop would blend in perfectly.</li>
+      </ul>
+    </div>
+    <div class="point">
+      <div class="kicker">5 · Balance</div>
+      <h3>60 · 30 · 10</h3>
+      <ul>
+        <li><b>60%</b> sage base and white cards: calm, lets the flowers lead.</li>
+        <li><b>30%</b> blush and leaf sections: the romantic and the serious moods.</li>
+        <li><b>10%</b> rose and tulip: buttons, prices, small details. Too much pink everywhere starts to feel like a children's shop.</li>
+      </ul>
+    </div>
+    <div class="point">
+      <div class="kicker">6 · Accessibility</div>
+      <h3>Never let pink vs green carry meaning alone</h3>
+      <p>About 1 in 12 men has red-green colour blindness and may struggle to tell pink from green when they're similar in lightness. Our pinks and greens differ a lot in lightness, so the design itself is fine. But "in stock / sold out" or error messages must also use words or icons, not colour only.</p>
+      <p style="margin-top:8px">Contrast: ink on sage 12:1, rose on sage 5.7:1, both above the WCAG AA minimum of 4.5:1. Bright tulip on sage is only 2.5:1, so it's never used for text.</p>
+    </div>
+  </div>
+
+  <div class="split">
+    <div class="side" style="background:#FBF6F4"><div class="ph" style="background-image:url(img/sofie.jpg)"></div><div class="t"><b>Warm white</b>Intimate, cosy, gift-like. The softest feel, but closer to what many florists already use.</div></div>
+    <div class="side" style="background:#EEF1E7"><div class="ph" style="background-image:url(img/sofie.jpg)"></div><div class="t"><b>Sage green</b>Fresh, like walking into a garden. Pink stands out more, and it matches the logo's leaves.</div></div>
+  </div>
+
+  <div class="verdict">
+    <div class="kicker">Specialist verdict</div>
+    <h3>Sage base, blush hero, rose buttons, tulip details</h3>
+    <p>Your instinct is right. A light sage base keeps the soft, romantic and warm mood, and adds freshness that a pink-and-white florist site doesn't have. It is also built directly from the logo: green leaves, pink tulips.</p>
+    <ul>
+      <li>Romance comes from the blush hero and the serif headlines, so the page stays soft even on green.</li>
+      <li>Warmth comes from choosing a yellow-leaning sage, never a blue or mint green.</li>
+      <li>Leaf green is kept for sympathy and the footer, so the page has a calm, serious anchor.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= A ================= -->
+<section class="wrap dir" id="a">
+  <div class="dir-head">
+    <span class="letter">A</span>
+    <h2>Tulpju rīts</h2>
+    <span class="mood">Soft, romantic, warm. A boutique florist.</span>
+  </div>
+  <div class="dir-body">
+    <div class="spec">
+      <div>
+        <h3>Palette</h3>
+        <div class="swatches">
+          <div class="sw"><div class="c" style="background:#FBF6F4"></div><div class="t"><b>Petal</b><code>#FBF6F4</code><br>Page background</div></div>
+          <div class="sw"><div class="c" style="background:#F6E3E5"></div><div class="t"><b>Blush</b><code>#F6E3E5</code><br>Sections, cards</div></div>
+          <div class="sw"><div class="c" style="background:#E9607F"></div><div class="t"><b>Tulip</b><code>#E9607F</code><br>Accents, icons</div></div>
+          <div class="sw"><div class="c" style="background:#A8304F"></div><div class="t"><b>Rose</b><code>#A8304F</code><br>Buttons, links</div></div>
+          <div class="sw"><div class="c" style="background:#344A2C"></div><div class="t"><b>Leaf</b><code>#344A2C</code><br>Footer, sympathy</div></div>
+          <div class="sw"><div class="c" style="background:#26301F"></div><div class="t"><b>Ink</b><code>#26301F</code><br>Text</div></div>
+        </div>
+        <div class="ratio" aria-hidden="true"><span style="flex:55;background:#FBF6F4"></span><span style="flex:20;background:#F6E3E5"></span><span style="flex:10;background:#344A2C"></span><span style="flex:8;background:#26301F"></span><span style="flex:5;background:#A8304F"></span><span style="flex:2;background:#E9607F"></span></div>
+        <p class="ratio-note">Roughly how much of the page each colour covers. Rose on white passes WCAG AA (6.6:1).</p>
+      </div>
+      <div>
+        <h3>Type</h3>
+        <div class="type">
+          <div class="row"><span>Display</span><div style="font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;line-height:1.1;font-weight:500">Ziedi ar <i>sirdi</i></div></div>
+          <div class="row"><span>Body</span><div style="font-family:'Jost',sans-serif;font-size:15px">Pasūti līdz 15:00, un piegādāsim šodien. Jost, clean and round.</div></div>
+          <div class="row"><span>Labels</span><div style="font-family:'Jost',sans-serif;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:500">Ziedu piegāde Ogrē</div></div>
+          <div class="glyphs" style="font-family:'Cormorant Garamond',serif;font-size:17px">ā č ē ģ ī ķ ļ ņ š ū ž · Доставка цветов в Огре</div>
+        </div>
+      </div>
+      <div class="why">
+        <h3>Why it works</h3>
+        <ul>
+          <li>Closest to the logo. The pink and green feel like the same brand.</li>
+          <li>Feels like gift-giving, which suits bouquets, flower boxes and Mother's Day.</li>
+          <li>Leaf green gives sympathy flowers a calm, respectful section of their own.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div>
+      <div class="mock pA" role="img" aria-label="Homepage mock in direction A">
+        <div class="m-nav">
+          <div class="m-logo"><img src="img/logo.png" alt=""></div>
+          <nav class="m-links"><a>Veikals</a><a>Kāzām</a><a>Sēru floristika</a><a>Automāts 24/7</a><a>Kontakti</a></nav>
+          <span class="m-cart">Grozs (0)</span>
+        </div>
+        <div class="m-hero">
+          <div class="copy">
+            <span class="m-eyebrow">Ģimenes floristi Ogrē · 15+ gadi</span>
+            <h4>Ziedi, kas pasaka <em>vairāk</em> par vārdiem</h4>
+            <p>Svaigi pušķi, ziedi kastītē un dāvanas. Piegādājam Ogrē un Ikšķilē septiņas dienas nedēļā.</p>
+            <div class="m-actions"><button class="m-btn" type="button">Izvēlēties pušķi</button><button class="m-btn ghost" type="button">Ziedu automāts 24/7</button></div>
+            <span class="m-cut"><i></i>Pasūti līdz 15:00, un piegādāsim šodien</span>
+          </div>
+          <div class="img" style="background-image:url(img/roses.jpg)"></div>
+        </div>
+        <div class="m-products">
+          <div class="head"><h5>Mūsu iecienītākie</h5><a>Skatīt visus</a></div>
+          <div class="m-grid">
+            <div class="m-card"><div class="ph" style="background-image:url(img/sofie.jpg)"><span class="m-badge">Salonā šodien</span></div><div class="info"><div><div class="n">Pušķis “Sofie”</div><div class="c">Ziedu pušķi</div></div><span class="p">€40</span></div></div>
+            <div class="m-card"><div class="ph" style="background-image:url(img/macaron.jpg)"></div><div class="info"><div><div class="n">Flowerbox ar makarūniem</div><div class="c">Saldās dāvanas</div></div><span class="p">€45</span></div></div>
+            <div class="m-card"><div class="ph" style="background-image:url(img/vase.jpg)"></div><div class="info"><div><div class="n">Līgavas pušķis “Maigais”</div><div class="c">Kāzām</div></div><span class="p">€50</span></div></div>
+          </div>
+        </div>
+        <div class="m-sym">
+          <div class="img" style="background-image:url(img/sympathy.jpg)"></div>
+          <div class="copy"><h6>Sēru floristika</h6><p>Vainagi, štrausi un sēru pušķi, gatavoti ar cieņu. Palīdzēsim izvēlēties.</p><span class="tel">+371 26533766</span></div>
+        </div>
+      </div>
+      <p class="mock-cap">Hero image cut with a curved corner, like a petal. Cormorant italic on the one word that carries the feeling.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= B ================= -->
+<section class="wrap dir" id="b">
+  <div class="dir-head">
+    <span class="letter">B</span>
+    <h2>Vakara dārzs</h2>
+    <span class="mood">Deep, luxurious, evening light. A premium atelier.</span>
+  </div>
+  <div class="dir-body">
+    <div class="spec">
+      <div>
+        <h3>Palette</h3>
+        <div class="swatches">
+          <div class="sw"><div class="c" style="background:#1C271B"></div><div class="t"><b>Forest</b><code>#1C271B</code><br>Header, hero, footer</div></div>
+          <div class="sw"><div class="c" style="background:#2B3A29"></div><div class="t"><b>Moss</b><code>#2B3A29</code><br>Dark surfaces</div></div>
+          <div class="sw"><div class="c" style="background:#F2EFEA"></div><div class="t"><b>Linen</b><code>#F2EFEA</code><br>Shop sections</div></div>
+          <div class="sw"><div class="c" style="background:#F2A3B4"></div><div class="t"><b>Petal</b><code>#F2A3B4</code><br>Buttons on dark</div></div>
+          <div class="sw"><div class="c" style="background:#D9587A"></div><div class="t"><b>Tulip</b><code>#D9587A</code><br>Sale, highlights</div></div>
+          <div class="sw"><div class="c" style="background:#FFFFFF"></div><div class="t"><b>White</b><code>#FFFFFF</code><br>Product cards</div></div>
+        </div>
+        <div class="ratio" aria-hidden="true"><span style="flex:40;background:#1C271B"></span><span style="flex:10;background:#2B3A29"></span><span style="flex:35;background:#F2EFEA"></span><span style="flex:8;background:#FFFFFF"></span><span style="flex:5;background:#F2A3B4"></span><span style="flex:2;background:#D9587A"></span></div>
+        <p class="ratio-note">Petal on forest passes WCAG AA (7.9:1). Dark hero sections make the flower colours glow.</p>
+      </div>
+      <div>
+        <h3>Type</h3>
+        <div class="type">
+          <div class="row"><span>Display</span><div style="font-family:'Playfair Display',Georgia,serif;font-size:28px;line-height:1.1;font-weight:500">Ziedi ar <i>sirdi</i></div></div>
+          <div class="row"><span>Body</span><div style="font-family:'Montserrat',sans-serif;font-size:14px">Pasūti līdz 15:00, un piegādāsim šodien. Montserrat, crisp and geometric.</div></div>
+          <div class="row"><span>Labels</span><div style="font-family:'Montserrat',sans-serif;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:600">Ziedu piegāde Ogrē</div></div>
+          <div class="glyphs" style="font-family:'Playfair Display',serif;font-size:16px">ā č ē ģ ī ķ ļ ņ š ū ž · Доставка цветов в Огре</div>
+        </div>
+      </div>
+      <div class="why">
+        <h3>Why it works</h3>
+        <ul>
+          <li>The most "high-end" first impression, and stands out from every other florist in the region.</li>
+          <li>Flowers photograph beautifully against dark green.</li>
+          <li>Risk: can feel heavy for a cheerful €25 bouquet or a balloon. Needs very good photos.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div>
+      <div class="mock pB" role="img" aria-label="Homepage mock in direction B">
+        <div class="m-nav">
+          <div class="m-logo"><span class="m-word">ZiediOgre<span style="color:#F2A3B4">.lv</span></span></div>
+          <nav class="m-links"><a>Veikals</a><a>Kāzām</a><a>Sēru floristika</a><a>Automāts 24/7</a><a>Kontakti</a></nav>
+          <span class="m-cart">Grozs · 0</span>
+        </div>
+        <div class="m-hero">
+          <div class="copy">
+            <span class="m-eyebrow">Ziedu salons Ogrē un Ikšķilē</span>
+            <h4>Katram mirklim <em>savs</em> zieds</h4>
+            <p>Mātes un meitas floristika ar vairāk nekā 15 gadu pieredzi. Svaigi ziedi katru dienu.</p>
+            <div class="m-actions"><button class="m-btn" type="button">Pasūtīt ziedus</button><button class="m-btn ghost" type="button">Kāzu floristika</button></div>
+            <span class="m-cut"><i></i>Piegāde šodien, ja pasūti līdz 15:00</span>
+          </div>
+          <div class="img" style="background-image:url(img/lilac.jpg)"></div>
+        </div>
+        <div class="m-products">
+          <div class="head"><h5>Mūsu iecienītākie</h5><a>Skatīt visus</a></div>
+          <div class="m-grid">
+            <div class="m-card"><div class="ph" style="background-image:url(img/florist.jpg)"><span class="m-badge">Salonā šodien</span></div><div class="info"><div><div class="n">Pušķis “Elegance”</div><div class="c">Ziedu pušķi</div></div><span class="p">€45</span></div></div>
+            <div class="m-card"><div class="ph" style="background-image:url(img/autumn.jpg)"></div><div class="info"><div><div class="n">Pušķis “Rudenīgais”</div><div class="c">Ziedu pušķi</div></div><span class="p">€50</span></div></div>
+            <div class="m-card"><div class="ph" style="background-image:url(img/macaron.jpg)"></div><div class="info"><div><div class="n">Flowerbox ar makarūniem</div><div class="c">Saldās dāvanas</div></div><span class="p">€45</span></div></div>
+          </div>
+        </div>
+        <div class="m-sym">
+          <div class="img" style="background-image:url(img/sympathy.jpg)"></div>
+          <div class="copy"><h6>Sēru floristika</h6><p>Vainagi, štrausi un sēru pušķi, gatavoti ar cieņu. Palīdzēsim izvēlēties.</p><span class="tel">+371 26533766</span></div>
+        </div>
+      </div>
+      <p class="mock-cap">Dark editorial frame, square corners, spaced capitals. The logo's wordmark is set in light text here, so the logo needs a light-on-dark version.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= C ================= -->
+<section class="wrap dir" id="c">
+  <div class="dir-head">
+    <span class="letter">C</span>
+    <h2>Svaigi griezti</h2>
+    <span class="mood">Bright, bold, modern. A confident local brand.</span>
+  </div>
+  <div class="dir-body">
+    <div class="spec">
+      <div>
+        <h3>Palette</h3>
+        <div class="swatches">
+          <div class="sw"><div class="c" style="background:#FFFFFF"></div><div class="t"><b>White</b><code>#FFFFFF</code><br>Page background</div></div>
+          <div class="sw"><div class="c" style="background:#F8C9D4"></div><div class="t"><b>Candy</b><code>#F8C9D4</code><br>Big colour blocks</div></div>
+          <div class="sw"><div class="c" style="background:#F0708E"></div><div class="t"><b>Tulip</b><code>#F0708E</code><br>Badges, accents</div></div>
+          <div class="sw"><div class="c" style="background:#2F4A2A"></div><div class="t"><b>Stem</b><code>#2F4A2A</code><br>Highlights</div></div>
+          <div class="sw"><div class="c" style="background:#F4F4F1"></div><div class="t"><b>Stone</b><code>#F4F4F1</code><br>Cards, sympathy</div></div>
+          <div class="sw"><div class="c" style="background:#1A2417"></div><div class="t"><b>Ink</b><code>#1A2417</code><br>Text, buttons</div></div>
+        </div>
+        <div class="ratio" aria-hidden="true"><span style="flex:50;background:#FFFFFF"></span><span style="flex:18;background:#F8C9D4"></span><span style="flex:14;background:#F4F4F1"></span><span style="flex:10;background:#1A2417"></span><span style="flex:5;background:#2F4A2A"></span><span style="flex:3;background:#F0708E"></span></div>
+        <p class="ratio-note">Exact logo pink, used only as fills, never for text. Ink buttons pass WCAG AAA.</p>
+      </div>
+      <div>
+        <h3>Type</h3>
+        <div class="type">
+          <div class="row"><span>Display</span><div style="font-family:'Oswald',sans-serif;font-size:28px;line-height:1;font-weight:500;text-transform:uppercase">Ziedi ar sirdi</div></div>
+          <div class="row"><span>Body</span><div style="font-family:'Manrope',sans-serif;font-size:14.5px">Pasūti līdz 15:00, un piegādāsim šodien. Manrope, friendly and very readable.</div></div>
+          <div class="row"><span>Labels</span><div style="font-family:'Oswald',sans-serif;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase">Ziedu piegāde Ogrē</div></div>
+          <div class="glyphs" style="font-family:'Oswald',sans-serif;font-size:16px">ā č ē ģ ī ķ ļ ņ š ū ž · Доставка цветов в Огре</div>
+        </div>
+      </div>
+      <div class="why">
+        <h3>Why it works</h3>
+        <ul>
+          <li>Uses the logo's own typeface for headlines, so the whole brand looks intentional.</li>
+          <li>Energetic and easy to recognise. Great for social posts, balloons and seasonal campaigns.</li>
+          <li>Risk: reads more "trendy shop" than "luxury atelier". Less fitting for weddings and sympathy.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div>
+      <div class="mock pC" role="img" aria-label="Homepage mock in direction C">
+        <div class="m-nav">
+          <div class="m-logo"><img src="img/logo.png" alt=""></div>
+          <nav class="m-links"><a>Veikals</a><a>Kāzām</a><a>Sēru floristika</a><a>Automāts 24/7</a><a>Kontakti</a></nav>
+          <span class="m-cart">Grozs (0)</span>
+        </div>
+        <div class="m-hero">
+          <div class="copy">
+            <span class="m-eyebrow" style="color:#1A2417">Pirmais ziedu automāts Ogrē · 24/7</span>
+            <h4>Svaigi ziedi <span>Ogrē</span> katru dienu</h4>
+            <p>Pušķi, baloni un dāvanas no ģimenes salona ar 15+ gadu pieredzi.</p>
+            <div class="m-actions"><button class="m-btn" type="button">Pasūtīt tagad</button><button class="m-btn ghost" type="button">Kur ir automāts?</button></div>
+            <span class="m-cut" style="color:#3d2a30"><i style="background:#2F4A2A"></i>Pasūti līdz 15:00, un piegādāsim šodien</span>
+          </div>
+          <div class="img" style="background-image:url(img/white.jpg)"></div>
+        </div>
+        <div class="m-products">
+          <div class="head"><h5>Mūsu iecienītākie</h5><a>Skatīt visus</a></div>
+          <div class="m-grid">
+            <div class="m-card"><div class="ph" style="background-image:url(img/sofie.jpg)"><span class="m-badge">Salonā šodien</span></div><div class="info"><div><div class="n">Pušķis “Sofie”</div><div class="c">Ziedu pušķi</div></div><span class="p">€40</span></div></div>
+            <div class="m-card"><div class="ph" style="background-image:url(img/florist.jpg)"></div><div class="info"><div><div class="n">Pušķis “Elegance”</div><div class="c">Ziedu pušķi</div></div><span class="p">€45</span></div></div>
+            <div class="m-card"><div class="ph" style="background-image:url(img/macaron.jpg)"></div><div class="info"><div><div class="n">Flowerbox ar makarūniem</div><div class="c">Saldās dāvanas</div></div><span class="p">€45</span></div></div>
+          </div>
+        </div>
+        <div class="m-sym">
+          <div class="img" style="background-image:url(img/sympathy.jpg)"></div>
+          <div class="copy"><h6>Sēru floristika</h6><p>Vainagi, štrausi un sēru pušķi, gatavoti ar cieņu. Palīdzēsim izvēlēties.</p><span class="tel">+371 26533766</span></div>
+        </div>
+      </div>
+      <p class="mock-cap">Big pink colour field and condensed capitals straight from the logo. The vending machine leads the hero.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= compare ================= -->
+<section class="wrap compare">
+  <h2>Side by side</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th></th><th>A · Tulpju rīts</th><th>B · Vakara dārzs</th><th>C · Svaigi griezti</th></tr></thead>
+      <tbody>
+        <tr><td>First impression</td><td>Romantic boutique</td><td>Luxury atelier</td><td>Bold modern shop</td></tr>
+        <tr><td>Fits the logo</td><td>Very closely</td><td>Needs a light-on-dark logo version</td><td>Very closely (same typeface)</td></tr>
+        <tr><td>Everyday bouquets, gifts, balloons</td><td>Strong</td><td>Medium</td><td>Strong</td></tr>
+        <tr><td>Weddings</td><td>Strong</td><td>Strongest</td><td>Medium</td></tr>
+        <tr><td>Sympathy flowers</td><td>Strong (leaf green section)</td><td>Strong</td><td>Medium</td></tr>
+        <tr><td>Works with current photos</td><td>Yes</td><td>Only the best ones</td><td>Yes</td></tr>
+        <tr><td>Stands out locally</td><td>Medium-high</td><td>High</td><td>High</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="rec">
+    <div class="pick">
+      <div class="label">Recommendation</div>
+      <h3>Go with A, and borrow B's dark green</h3>
+      <p>Tulpju rīts suits what they sell and who buys it: gifts for people they love. It fits the new logo and works with the photos they already have. To make it feel more high-end:</p>
+      <ul>
+        <li>Use B's deep forest green for the footer, the sympathy section and the vending machine feature, so the page has depth and the pink doesn't get sugary.</li>
+        <li>Keep the Cormorant italic for one word per headline, not whole sentences.</li>
+        <li>Plan one consistent photoshoot style: same light background, soft daylight, hands holding the bouquet.</li>
+      </ul>
+    </div>
+    <div>
+      <div class="label">What to decide</div>
+      <h3>Pick a direction, or mix and match</h3>
+      <p>Tell me which direction feels right, or combine parts. For example, "A colours with C's Oswald labels". Next I'll turn the chosen direction into a full style guide:</p>
+      <ul>
+        <li>Colour tokens with light and dark variants</li>
+        <li>Type scale for headings, body, prices and buttons</li>
+        <li>Buttons, product cards, badges and form fields</li>
+        <li>Photo style rules for the client's next shoot</li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="wrap">Prepared for the ziediogre.lv rebuild · Photos from the client's current shop · December 2026</footer>
+<script>
+(function(){
+  var mock=document.getElementById('mockD');
+  var opts={base:['sage','petal'],hero:['blush','sage','tulip','rose'],type:['cormorant','fraunces','gilda','noto','forum','yeseva','tenor','oswald']};
+  function set(key,v){
+    if(!opts[key]||opts[key].indexOf(v)<0)return;
+    mock.setAttribute('data-'+key,v);
+    document.querySelectorAll('.switch button[data-'+key+']').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset[key]===v));});
+    try{localStorage.setItem('zo3-'+key,v);}catch(e){}
+  }
+  document.querySelectorAll('.switch button').forEach(function(b){
+    var key=b.dataset.base?'base':b.dataset.hero?'hero':'type';
+    b.addEventListener('click',function(){set(key,b.dataset[key]);});
+  });
+  try{Object.keys(opts).forEach(function(k){var s=localStorage.getItem('zo3-'+k);if(s)set(k,s);});}catch(e){}
+})();
+</script>

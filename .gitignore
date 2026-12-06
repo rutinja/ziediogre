@@ -3,3 +3,6 @@ node_modules/
 temporary screenshots/
 *.zip
 .env
+
+# Scraped originals from ziediogre.lv (166MB, re-downloadable from content/source/raw/all-image-urls.txt)
+content/source/images/
